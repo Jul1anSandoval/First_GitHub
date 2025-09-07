@@ -9,9 +9,7 @@ int main()
 {
     int num1, num2, product, sum;
 
-        cout << "\nMy name is  "
-        "Julian Oswaldo Sandoval Mejia" << endl <<
-    "Julian Sandoval" << endl;
+        cout << "\nMy name is  " << "Julian Sandoval" << endl;
 
     cout << "\nEnter the first number >";
     cin >> num1;
@@ -29,8 +27,7 @@ int main()
 
 /*
  
-My name is  Julian Oswaldo Sandoval Mejia
-Julian Sandoval
+My name is Julian Sandoval
 
 Enter the first number >5
 
